@@ -93,7 +93,7 @@ final class other_test extends advanced_testcase {
     /**
      * Test install and uninstall.
      */
-    #[CoversNothing()]
+    #[CoversNothing]
     public function test_install_uninstall(): void {
         global $CFG;
         include($CFG->dirroot . '/enrol/coursecompleted/db/install.php');
