@@ -31,6 +31,7 @@ use advanced_testcase;
 use context_course;
 use stdClass;
 use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\CoversNothing;
 
 /**
  * Coursecompleted enrolment plugin other tests.
